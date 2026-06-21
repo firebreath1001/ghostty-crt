@@ -1,0 +1,89 @@
+# ── Theme ──────────────────────────────────
+# Tokyo Night theme (manual)
+palette = 0=#15161e
+palette = 1=#f7768e
+palette = 2=#9ece6a
+palette = 3=#e0af68
+palette = 4=#7aa2f7
+palette = 5=#bb9af7
+palette = 6=#7dcfff
+palette = 7=#a9b1d6
+palette = 8=#414868
+palette = 9=#f7768e
+palette = 10=#9ece6a
+palette = 11=#e0af68
+palette = 12=#7aa2f7
+palette = 13=#bb9af7
+palette = 14=#7dcfff
+palette = 15=#c0caf5
+background = #1a1b26
+foreground = #c0caf5
+cursor-color = #c0caf5
+cursor-text = #15161e
+selection-background = #33467c
+selection-foreground = #c0caf5
+# ── Font ───────────────────────────────────
+font-family = "JetBrains Mono"
+font-size = 14
+adjust-cell-height = 10%
+# Enable font ligatures (looks great with JetBrains Mono)
+font-feature = calt
+font-feature = liga
+font-feature = ss01
+
+# Thicker font weight
+font-style = "Regular"
+# ── CRT effect ─────────────────────────────
+# Retro CRT monitor look: curvature, scanlines, phosphor mask, glow, flicker.
+# Tune the constants at the top of shaders/crt.glsl, then reload (ctrl+shift+,).
+custom-shader = shaders/crt.glsl
+# Required for the flicker/animation in the shader.
+custom-shader-animation = true
+
+# ── Window ─────────────────────────────────
+window-padding-x = 24
+window-padding-y = 18
+window-padding-balance = true
+# Opaque looks more like a real CRT; the screen curvature shows the desktop
+# at the corners otherwise. Bump these back up if you prefer the glassy look.
+background-opacity = 1.0
+background-blur-radius = 0
+# Remove the title bar / window controls (1.3.x enum: none|auto|client|server).
+window-decoration = none
+# Toggle the title bar / window controls at runtime (Linux only).
+keybind = ctrl+shift+d=toggle_window_decorations
+# Hide the tab bar entirely (no runtime toggle exists for this; config only).
+window-show-tab-bar = never
+gtk-tabs-location = hidden
+# Since the tab bar is hidden, use this to pop up a grid of all open tabs.
+keybind = ctrl+shift+o=toggle_tab_overview
+# Fill the entire monitor on launch. Toggle at runtime with ctrl+shift+enter.
+fullscreen = true
+# ── Cursor ─────────────────────────────────
+cursor-style = bar
+cursor-style-blink = true
+# ── Quality of life ────────────────────────
+mouse-hide-while-typing = true
+copy-on-select = clipboard
+confirm-close-surface = false
+shell-integration = detect
+minimum-contrast = 1.1
+keybind = global:ctrl+grave_accent=toggle_quick_terminal
+quick-terminal-position = top
+quick-terminal-size = 50%
+quick-terminal-autohide = true
+quick-terminal-animation-duration = 0.15
+
+
+# Nicer window title
+title = "terminal"
+
+# Bold text in bright colors
+bold-is-bright = true
+
+# Resize overlay shows dimensions when resizing
+resize-overlay = always
+resize-overlay-position = center
+
+# Smoother cursor blink
+cursor-style-blink = true
